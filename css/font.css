@@ -1,0 +1,34 @@
+@charset "UTF-8";
+@import url(https://fonts.googleapis.com/css?family=Audiowide|Jua);
+
+@font-face {
+  font-family: Base;
+  src: url(fonts/NanumGothic-Regular.ttf);
+}
+@font-face {
+  font-family: BaseBold;
+  src: url(fonts/NanumGothic-Bold.ttf);
+}
+@font-face {
+  font-family: BaseEn;
+  src: url(fonts/Ubuntu-Medium.ttf);
+}
+@font-face {
+  font-family: BaseEnB;
+  src: url(fonts/Ubuntu-Bold.ttf);
+}
+
+html, input, button {font-family: "Audiowide", sans-serif;}
+
+h2 + p,
+h3 + p, 
+.ko {font-family: "Jua"}
+
+
+
+
+
+
+
+
+
